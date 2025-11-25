@@ -1,0 +1,12 @@
+# Inferred Python dependencies for the Django backend
+# Adjust versions if you need to match an existing environment.
+
+Django==5.2.8
+djangorestframework==3.20.1
+django-cors-headers==4.0.0
+pandas==2.2.2
+python-dotenv==1.0.0
+
+# Optional / recommended for production deployments
+# gunicorn==21.0.0
+djangorestframework-simplejwt==5.2.2
